@@ -6,6 +6,8 @@ CindraOS 1.0.0 is a Debian 13 (Trixie)-based live Linux distribution with a cust
 
 CindraOS is a **live system**, not an installer. Boot it from a USB drive or in a virtual machine, try the desktop, and shut down. Changes made during the session are not saved unless you copy them to another drive.
 
+An independent Android guest edition is being explored in [`android/`](android/README.md). It does not change the Debian live edition.
+
 [Releases and downloads](https://github.com/danielwav1/CindraOS/releases) · [Project website](https://danielwav1.github.io/CindraOS) · [Issues](https://github.com/danielwav1/CindraOS/issues) · [Discussions](https://github.com/danielwav1/CindraOS/discussions)
 
 ## CindraOS 1.0.0 Stable
